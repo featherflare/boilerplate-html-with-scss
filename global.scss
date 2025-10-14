@@ -1,0 +1,27 @@
+/* Color Variable */
+$primary: #b50000;
+$textread: #333333;
+$textread-white: #fff;
+$textread-medium: #8e8e8e;
+
+/* Linear Box */
+$button-color: #fce8c8 0%, #f1d4ab 11%, #e6c08e 25%, #dfb47c 37%, #ddb076 45%,
+  #ddb279 62%, #e0b883 75%, #e5c394 88%, #e6c698 90%, #e5c394 93%, #e2bd8a 97%,
+  #ddb076 100%;
+$bg-color: #89070b 6%, #b2161f 7%, #b2161f 14%, #7b0405 20%, #b50000 20%,
+  #b50000 100%;
+
+/* BOX SHADOW LISTS */
+$fortune-box-shadow: 2px 4px 10px 0px #0000001a, 8px 16px 18px 0px #00000017,
+  19px 37px 25px 0px #0000000d, 34px 66px 29px 0px #00000003,
+  52px 102px 32px 0px #00000000;
+$fortune-stick-shadow: 2px 0px 4px 0px #00000063, 7px 0px 7px 0px #00000057,
+  15px 0px 9px 0px #00000033, 27px 0px 11px 0px #0000000f,
+  43px 0px 12px 0px #00000003;
+
+@mixin linearGradient($direction, $list) {
+  background: -webkit-linear-gradient($direction, $list);
+  background: -moz-linear-gradient($direction, $list);
+  background: -o-linear-gradient($direction, $list);
+  background: linear-gradient($direction, $list);
+}
